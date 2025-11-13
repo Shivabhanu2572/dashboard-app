@@ -1,0 +1,19 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": 101, "title": "Widget 1", "text": "Random data 1" },
+        { "id": 102, "title": "Widget 2", "text": "Random data 2" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Security Metrics",
+      "widgets": [
+        { "id": 201, "title": "Widget A", "text": "Random data A" }
+      ]
+    }
+  ]
+}

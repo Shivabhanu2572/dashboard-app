@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Optional custom theme overrides */
+@theme {
+  --font-sans: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  --color-primary: #2563eb; /* blue-600 */
+}
+
+/* You can still use normal CSS if you like */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-gray-100);
+  color: var(--color-gray-900);
+}
